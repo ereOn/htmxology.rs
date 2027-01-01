@@ -19,7 +19,7 @@ askama = { version = "0.16" }
 axum = { version = "0.8", features = ["tokio"]}
 axum-extra = { version = "0.12", features = ["form"] }
 convert_case = "0.12"
-itertools = "0.15"
+itertools = "0.16"
 listenfd = "1"
 hex = "0.4"
 http = "1"
